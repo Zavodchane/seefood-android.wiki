@@ -1,5 +1,5 @@
 **Начало работы**
-* [Добро пожаловать в SEEFOOD](https://github.com/Zavodchane/seefood/wiki/Добро-пожаловать-в-SEEFOOD)
+* [Добро пожаловать в SEEFOOD](https://github.com/Zavodchane/seefood/wiki/Добро-пожаловать-в-SEEFOOD.)
 * [Главный экран](https://github.com/Zavodchane/seefood/wiki/Главный-Экран)
 
 **Функционал**
