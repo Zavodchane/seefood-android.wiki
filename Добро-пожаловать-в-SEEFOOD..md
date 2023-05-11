@@ -1,6 +1,6 @@
 <div id="header" align="center">
 <h1>
-SEEFOOD. Классификатор блюд.
+SEEFOOD. Классификатор блюд
 </h1>
 <img src="https://i.pinimg.com/originals/5f/6d/5a/5f6d5a0b44c17041614fc303cadaaeab.png" height="`1080# " width="1920"/>
 </div>
